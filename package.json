@@ -1,0 +1,33 @@
+{
+  "name": "dsh-zh-localization",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chinese localization toolkit for DeepSeek Harness (DSH): point plugin detail pages at bundled Chinese docs, audit locales, skills, slash commands and docs coverage.",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests/localizer.test.mjs",
+    "dry-run": "node dsh-zh-localizer.js --dry-run"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "localization",
+    "chinese",
+    "i18n",
+    "plugin",
+    "toolkit"
+  ],
+  "author": "qiqi0126",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/qiqi0126/dsh-zh-localization.git"
+  },
+  "homepage": "https://github.com/qiqi0126/dsh-zh-localization#readme",
+  "bugs": {
+    "url": "https://github.com/qiqi0126/dsh-zh-localization/issues"
+  }
+}
